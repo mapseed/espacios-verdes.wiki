@@ -1,4 +1,4 @@
-[name](page)
+[Equipo](page)
 <br>
 [name](page)
 <br>
