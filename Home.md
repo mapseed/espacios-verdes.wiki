@@ -6,7 +6,8 @@ Increasing urban green spaces is one successful strategy to combat increased hea
 ## Goal for MediaLab-Prado Workshop
 Develop a fully functional prototype for the New York Restoration Project, and ideally a test project for the City of Madrid as well. Once the workshop is complete NYRP would like to use and test the prototype. 
 
-# Key accomplishments
-* One
-* Two
-* Three
+# Key Tasks
+* Gather Open data for Brooklyn/NYC
+* Gather Satellite data for flooding and urban heat island effect for Brooklyn/NYC
+* Finalize UX wireframes and survey design
+* Set up Mapseed instance for NYRP projects
