@@ -10,8 +10,11 @@ Density - https://data.cityofnewyork.us/City-Government/NYC_Population_Neighnbor
 
 #### Transports
 Subways lines - https://data.cityofnewyork.us/Transportation/Subway-Lines/3qz8-muuu
+
 Subways stations - https://data.cityofnewyork.us/Transportation/Subway-Entrances/drex-xx56
+
 Bus routes - https://www.baruch.cuny.edu/confluence/display/geoportal/NYC+Mass+Transit+Spatial+Layers
+
 Bike lanes - https://data.cityofnewyork.us/Transportation/Bike-Routes/7vsa-caz7
 
 #### Housing - https://data.cityofnewyork.us/City-Government/New-York-City-Population-By-Census-Tracts/37cg-gxjd/data or - http://www1.nyc.gov/site/planning/data-maps/open-data/dwn-gis-zoning.page#metadata
