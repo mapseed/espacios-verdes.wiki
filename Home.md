@@ -1,4 +1,5 @@
 Welcome to the espacios-verdes wiki!
+Bienvenido a wiki espacios-verdes!
 
 # Project Overview
 ## Problem / Problema
@@ -6,8 +7,9 @@ Increasing urban green spaces is one successful strategy to combat increased hea
 
 Aumentar los espacios verdes urbanos es una estrategia eficaz para combatir las cada vez más frecuentes olas de calor y los riesgos de efecto isla de calor causados por el cambio climático, empleando la participación comunitaria en su planificación y el mantenimiento necesario para su éxito. La participación comunitaria asegura que los proyectos de espacios verdes urbanos atiendan las necesidades locales y reflejen la historia cultural, demográfica y del desarrollo de la comunidad. Sin embargo, la colaboración comunitaria en persona puede ser costosa a la hora de prepararla, dirigirla, difundirla y repetirla.
 
-## Goal for MediaLab-Prado Workshop
+## Goal for MediaLab-Prado Workshop / Objetivos
 Develop a fully functional prototype for the New York Restoration Project, and ideally a test project for the City of Madrid as well. Once the workshop is complete NYRP would like to use and test the prototype. 
+Desarrollo de 
 
 # Key Tasks
 * Gather Open data for Brooklyn/NYC
