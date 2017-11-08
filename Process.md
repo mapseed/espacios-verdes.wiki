@@ -5,6 +5,7 @@ Faced with the need to draw a profile of the area where the project will be impl
 
 #### Population
 Age - https://data.cityofnewyork.us/City-Government/New-York-City-Population-By-Census-Tracts/37cg-gxjd/data   or - https://factfinder.census.gov/faces/nav/jsf/pages/index.xhtml
+
 Density - https://data.cityofnewyork.us/City-Government/NYC_Population_Neighnborhoods/8hez-9j33
 
 #### Transports
