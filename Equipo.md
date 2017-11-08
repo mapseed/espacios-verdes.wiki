@@ -1,9 +1,16 @@
-Erika Whillas - 
+Erika Whillas - Project lead
+
+Jake Caggiano - 
 
 Luke Swart - Ingeniero informático
 
-Malu Oliveria - 
+Sonia Delgado Berrocal - Urbanismo/Paisajismo e investigación
 
+Malu Oliveria - Comunicación e investigación
+
+Carles Boïls Gisbert - GIS expert
+
+Trevor Croxson - Developer
 
 ...
 ...
