@@ -10,7 +10,7 @@ Aumentar los espacios verdes urbanos es una estrategia eficaz para combatir las 
 ## Goal for MediaLab-Prado Workshop / Objetivos
 Develop a fully functional prototype for the New York Restoration Project, and ideally a test project for the City of Madrid as well. Once the workshop is complete NYRP would like to use and test the prototype. 
 
-Desarrollo de 
+Desarrollo de prototipo completamente funcional para el Proyecto de Restauración de New York y prueba para la ciudad de Madrid. Una vez se complete el proyecto NYRP sería deseable usar y probar el prototipo.
 
 # Key Tasks
 * Gather Open data for Brooklyn/NYC
