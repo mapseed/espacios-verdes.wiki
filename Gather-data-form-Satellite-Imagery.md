@@ -5,7 +5,7 @@ _Data Source: https://remotepixel.ca/projects/satellitesearch.html_
 Check hottest days in New York for and Madrid in 2016.
 
 	- New York: _13th August 2016_
-	- Madrid: One of the hottest days was on _9th July 2016_
+	- Madrid: _One of the hottest days was on 9th July 2016_
 
 ![Madrid 9 July 2016](https://github.com/mapseed/espacios-verdes/blob/master/Average%20Weather%2009072016.PNG)
 
