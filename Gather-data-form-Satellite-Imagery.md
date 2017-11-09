@@ -17,7 +17,7 @@ Luckily we had Satellite Imagery data for one of the hottest days and we downloa
 ## **PROCEDURE**
 
 
-The data to generate the Land Surface Temperature (LSD) that we need is the Landsat 8 ([link](https://landsat.usgs.gov/what-are-band-designations-landsat-satellites)) Band 10 and MDL
+To generate the data for the Land Surface Temperature (LSD) we need Landsat 8 ([link](https://landsat.usgs.gov/what-are-band-designations-landsat-satellites)) Band 10 and MDL
 - Band 10: Thermal Infrared (TIRS) 1
 - MTL: Metadata of satellite information
 
