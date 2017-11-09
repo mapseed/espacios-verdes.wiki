@@ -1,5 +1,6 @@
 _Data Source: https://remotepixel.ca/projects/satellitesearch.html_
 
+**GETTING DATA**
 Check hottest days in New York for and Madrid in 2016.
 
 	- New York: _13th August 2016_
@@ -12,6 +13,8 @@ There wasn’t data available for this day in the source so we decided to get th
 
 Luckily we had Satellite Imagery data for one of the hottest days and we downloaded the data for 9th July 2017.
 
+**PROCEDURE**
+
 The data to generate the Land Surface Temperature (LSD) that we need is the Landsat 8 ([link](https://landsat.usgs.gov/what-are-band-designations-landsat-satellites)) Band 10 and MDL
 - Band 10: Thermal Infrared (TIRS) 1
 - MTL: Metadata of satellite information
@@ -20,15 +23,28 @@ Based on the location of the cities the data was selected and downloaded.
 
 Once downloaded I loaded into QGIS and manipulate the data following this article which shows how the algorithm is calculated in ERDAS Software [here](http://community.hexagongeospatial.com/t5/Spatial-Recipes/Converting-Landsat-8-Thermal-Band-10-to-Temperature-values/ta-p/4230):
 
-**Clip data → TOA Radiance → Kelvin → Celsius → Polygonize → Smooth polygons**
+1. Clip data
+2. TOA Radiance 
+3. Kelvin 
+4. Celsius 
+5. Polygonize 
+6. Smooth polygons
 
 
 All this analysis and Raster manipulation was done using the QGIS Plugin “Semi-Automatic Classification Plugin” and the SAGA geotoolbox.
 
+**Clipping original raster data**
+![Clipping](https://github.com/mapseed/espacios-verdes/blob/master/clipping.PNG)
+
+**Analyzing & calculating temperature in Celsius (From NIR to Temperature)**
+![celsius](https://github.com/mapseed/espacios-verdes/blob/master/Temperature.PNG)
+
+**Polygonize the raster data**
+![polygonize](https://github.com/mapseed/espacios-verdes/blob/master/polygonize.PNG)
 
 
 
-## Decidng style 
+**## \Styling** 
 
 ![First style](https://github.com/mapseed/espacios-verdes/blob/master/capture.PNG)
 
