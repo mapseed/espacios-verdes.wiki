@@ -14,6 +14,6 @@ Desarrollo de prototipo completamente funcional para el Proyecto de Restauració
 
 # Key Tasks
 * Gather Open data for Brooklyn/NYC
-* Gather Satellite data for flooding and urban heat island effect for Brooklyn/NYC
+* [Gather Satellite data for flooding and urban heat island effect for Brooklyn/NYC](https://github.com/mapseed/espacios-verdes/wiki/Gather-data-form-Satellite-Imagery)
 * Finalize UX wireframes and survey design
 * Set up Mapseed instance for NYRP projects
