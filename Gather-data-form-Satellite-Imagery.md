@@ -1,6 +1,7 @@
 _Data Source: https://remotepixel.ca/projects/satellitesearch.html_
 
-**GETTING DATA**
+## **GETTING DATA**
+
 Check hottest days in New York for and Madrid in 2016.
 
 	- New York: _13th August 2016_
@@ -13,7 +14,8 @@ There wasn’t data available for this day in the source so we decided to get th
 
 Luckily we had Satellite Imagery data for one of the hottest days and we downloaded the data for 9th July 2017.
 
-**PROCEDURE**
+## **PROCEDURE**
+
 
 The data to generate the Land Surface Temperature (LSD) that we need is the Landsat 8 ([link](https://landsat.usgs.gov/what-are-band-designations-landsat-satellites)) Band 10 and MDL
 - Band 10: Thermal Infrared (TIRS) 1
@@ -44,7 +46,7 @@ All this analysis and Raster manipulation was done using the QGIS Plugin “Semi
 
 
 
-**## \Styling** 
+## **Styling** 
 
 ![First style](https://github.com/mapseed/espacios-verdes/blob/master/capture.PNG)
 
