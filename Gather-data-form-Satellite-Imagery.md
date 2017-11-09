@@ -15,7 +15,7 @@ The data to generate the Land Surface Temperature (LSD) that we need is the Land
 
 Based on the location of the cities the data was selected and downloaded.
 
-Once downloaded I loaded into QGIS and manipulate the data following this article which shows how the algorithm is calculated in ERDAS Software (`[here](http://community.hexagongeospatial.com/t5/Spatial-Recipes/Converting-Landsat-8-Thermal-Band-10-to-Temperature-values/ta-p/4230)`):
+Once downloaded I loaded into QGIS and manipulate the data following this article which shows how the algorithm is calculated in ERDAS Software [here](http://community.hexagongeospatial.com/t5/Spatial-Recipes/Converting-Landsat-8-Thermal-Band-10-to-Temperature-values/ta-p/4230):
 
 **Clip data → TOA Radiance → Kelvin → Celsius → Polygonize → Smooth polygons**
 
