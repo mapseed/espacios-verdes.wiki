@@ -25,7 +25,9 @@ Bus routes - https://www.baruch.cuny.edu/confluence/display/geoportal/NYC+Mass+T
 
 Bike lanes - https://data.cityofnewyork.us/Transportation/Bike-Routes/7vsa-caz7
 
-#### Housing - https://data.cityofnewyork.us/City-Government/New-York-City-Population-By-Census-Tracts/37cg-gxjd/data or - http://www1.nyc.gov/site/planning/data-maps/open-data/dwn-gis-zoning.page#metadata
+#### Housing - https://data.cityofnewyork.us/City-Government/New-York-City-Population-By-Census-Tracts/37cg-gxjd/data 
+
+#### Zoning - http://www1.nyc.gov/site/planning/data-maps/open-data/dwn-gis-zoning.page#metadata
 
 #### Flood - https://project.wnyc.org/flooding-sandy-new/#12.00/40.6776/-74.0620
 
