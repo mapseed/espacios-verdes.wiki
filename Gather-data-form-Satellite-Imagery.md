@@ -54,6 +54,10 @@ All this analysis and Raster manipulation was done using the QGIS Plugin “Semi
 
 ![Third style](https://github.com/mapseed/espacios-verdes/blob/master/Capture3.PNG)
 
+![Last style](https://github.com/mapseed/espacios-verdes/blob/master/lastStyle.PNG)
+
+
+
 
 
 
