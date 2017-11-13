@@ -40,6 +40,22 @@ On the other hand, we wanted to put more emphasis in manufacturing areas. Follow
 We generate data for for all the layers mentioned. Different ideas where on the table to generate the final finales to be downloaded to the server. We finally decided the best way to do this was to created a shapefile for each of the layers and SLD (style file). Once we got this file we uploaded to GeoServer and it will provide the data in PNG format to be displayed as WMS on the mapseed project.
 
 
+## How the live version looks like [link](http://williams.mapseed.org/11/40.77534/-73.90297)
+
+### Layers
+![Last style](https://github.com/mapseed/espacios-verdes/blob/master/legend.PNG)
+
+### Transit
+![Last style](https://github.com/mapseed/espacios-verdes/blob/master/transit.PNG)
+
+### Zoning
+![Last style](https://github.com/mapseed/espacios-verdes/blob/master/zoning.PNG)
+
+### Bike lanes
+
+![Last style](https://github.com/mapseed/espacios-verdes/blob/master/bikelanes.PNG)
+
+
 
 
 
