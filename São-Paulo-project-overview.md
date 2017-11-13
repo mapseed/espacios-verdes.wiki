@@ -1,0 +1,5 @@
+With about 12,4 million inhabitants, São Paulo has 12,4 square meters of green areas per each one,  which is within de UN average. But this average is deeply unequal depending on the region of the city. In downtown, for instance, the index is only 6 square meters for people, while in the further south  – 37 km far from the center - it reaches 2.655 square meters. In the other hand, São Paulo downtown emits most of the pollutants, specially that cause the greenhouse effect.
+
+To change this situation, São Paulo community and activists of environment have been organizing themselves in groups do ask for the new parks creation. One of the most important movement is Parque Augusta, which has been active since 2013 vindicating a park in Consolação neighborhood, in the heart of city center. The area is 24 mil square meters and represents de last green free area in downtown.
+
+The objective of the platform (tool) will be to listen the community about what they want to do in this area and presents a project to the mayor, who is willing now to give this park to the city.
