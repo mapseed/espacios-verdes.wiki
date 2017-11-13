@@ -56,8 +56,9 @@ All this analysis and Raster manipulation was done using the QGIS Plugin “Semi
 
 ![Last style](https://github.com/mapseed/espacios-verdes/blob/master/lastStyle.PNG)
 
+## How the live version looks like [link](http://williams.mapseed.org/11/40.77534/-73.90297)
 
-
+![Last style](https://github.com/mapseed/espacios-verdes/blob/master/heat%20wave%20Live.PNG)
 
 
 
