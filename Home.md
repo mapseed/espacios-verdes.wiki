@@ -16,4 +16,4 @@ Desarrollo de prototipo completamente funcional para el Proyecto de Restauració
 * Gather Open data for Brooklyn/NYC
 * [Gather Satellite data for flooding and urban heat island effect for Brooklyn/NYC](https://github.com/mapseed/espacios-verdes/wiki/Gather-data-form-Satellite-Imagery)
 * Finalize UX wireframes and survey design
-* Set up Mapseed instance for NYRP projects, a green corridor in Madrid, and Parque Augusta in Sao Paulo
+* Set up Mapseed instance for NYRP projects, a green corridor in Madrid, and [Parque Augusta](https://github.com/mapseed/espacios-verdes/wiki/S%C3%A3o-Paulo-project-overview) in Sao Paulo
