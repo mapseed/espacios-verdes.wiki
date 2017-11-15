@@ -6,8 +6,8 @@ To change this situation, the São Paulo community and environmental activists h
 
 Para cambiar esta situación, la comunidad de São Paulo y los activistas ambientales se han organizado en grupos para solicitar la creación de nuevos parques. Uno de los movimientos más importantes es Parque Augusta, que ha estado activo desde 2013 reivindicando un parque en el barrio Consolação, en el corazón de la ciudad. El terreno tiene 24 mil metros cuadrados y representa la última área verde libre en el centro de la ciudad.
 
-The objective of the Village Vanguard project will be to listen the community about what they want to do in this area and present a project to the mayor, who is willing now to give this park to the city and a green corridor to link it to Roosevelt Square.
+The objective of the Village Vanguard project, which will be implemented by Movimento Parque Augusta and Rede Novos Parques, is to listen the community about what they want to do in this area and present a project to the mayor, who is willing now to give this park to the city and a green corridor to link it to Roosevelt Square.
 
-El objetivo del proyecto Village Vanguard será escuchar a la comunidad sobre lo que quieren hacer en esta área y presentarle un proyecto al alcalde, que está dispuesto a dar este parque a la ciudad y un corredor verde para vincularlo con la Plaza Roosevelt.
+El objetivo del proyecto Village Vanguard, que se llevará a cabo por el Movimiento Parque Augusta y Rede Nuevos Parques, será escuchar a la comunidad sobre lo que quieren hacer en esta área y presentarle un proyecto al alcalde, que está dispuesto a dar este parque a la ciudad y un corredor verde para vincularlo con la Plaza Roosevelt.
 
 
