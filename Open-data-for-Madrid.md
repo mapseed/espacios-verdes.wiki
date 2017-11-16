@@ -2,7 +2,7 @@ We searched in internet and we found different source of data. Once we have all 
 
 We decided to display four main groups of data sets:
 
-Transit: public transportation services in the city of Madrid:
+- Transit: public transportation services in the city of Madrid:
   - [metro](http://datos.madrid.es/portal/site/egob/menuitem.c05c1f754a33a9fbe4b2e4b284f1a5a0/?vgnextoid=08055cde99be2410VgnVCM1000000b205a0aRCRD&vgnextchannel=374512b9ace9f310VgnVCM100000171f5a0aRCRD&vgnextfmt=default)
 
   - [líneas de autobuses](http://datos.madrid.es/portal/site/egob/menuitem.c05c1f754a33a9fbe4b2e4b284f1a5a0/?vgnextoid=08055cde99be2410VgnVCM1000000b205a0aRCRD&vgnextchannel=374512b9ace9f310VgnVCM100000171f5a0aRCRD&vgnextfmt=default)           
