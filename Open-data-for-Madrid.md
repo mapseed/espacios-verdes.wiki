@@ -21,6 +21,6 @@ We decided to display four main groups of data sets:
 
 - Community gardens - [Huertos urbanos](https://www.google.com/maps/d/u/0/viewer?mid=1jGiqpTKUrgy63rG-KJuJ9uCKZiM&hl=en_US&ll=40.40827725866448%2C-3.6744559999999638&z=11)
 
-- Heat waves - [olas calor](http://www.aemet.es/es/conocermas/recursos_en_linea/publicaciones_y_estudios/estudios/detalles/olascalor)
+- Heat waves - [Olas de calor](http://www.aemet.es/es/conocermas/recursos_en_linea/publicaciones_y_estudios/estudios/detalles/olascalor)
 
-- Temperatures / precipitation: http://www.aemet.es/es/serviciosclimaticos/cambio_climat/result_graficos?opc4=0&opc1=28&opc6=0
+- Temperatures / precipitation: [servicios climáticos](http://www.aemet.es/es/serviciosclimaticos/cambio_climat/result_graficos?opc4=0&opc1=28&opc6=0)
