@@ -9,7 +9,7 @@ We decided to display four main groups of data sets:
   - [subway entrance](https://data.cityofnewyork.us/Transportation/Subway-Entrances/drex-xx56) 
   - [buses routes](https://www.baruch.cuny.edu/confluence/display/geoportal/NYC+Mass+Transit+Spatial+Layers) 
   - [buses stops](https://www.baruch.cuny.edu/confluence/display/geoportal/NYC+Mass+Transit+Spatial+Layers) 
-- [Bike lanes](https://data.cityofnewyork.us/Transportation/Bike-Routes/7vsa-caz7) Let's try thin greenn lines for bike lanes ([dashed](http://bl.ocks.org/d3noob/7688787)?)
+- [Bike lanes](https://data.cityofnewyork.us/Transportation/Bike-Routes/7vsa-caz7) Let's try thin green lines for bike lanes ([dashed](http://bl.ocks.org/d3noob/7688787)?)
 - [Zoning](http://www1.nyc.gov/site/planning/data-maps/open-data/dwn-gis-zoning.page#metadata) : display the different land uses of the the city. We split the zoning in four different zones
   - Residential
   - Manufacturing
