@@ -1,6 +1,6 @@
 Erika Whillas - Project lead
 
-Jake Caggiano - 
+Jake Caggiano - Developer
 
 Luke Swart - Ingeniero informático
 
