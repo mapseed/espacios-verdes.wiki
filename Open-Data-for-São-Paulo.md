@@ -10,3 +10,5 @@ Residential
 Manufacturing
 Parks
 Commercial
+
+The climate forecasts for São Paulo came from [Centro Nacional de Ciências do Sistema Terra](http://www.ccst.inpe.br/diagnosticos/projecoes-climaticas/) (CCST) do Instituto Nacional de Pesquisas Espaciais (INPE).
