@@ -1,3 +1,7 @@
+_## **WORK FLOW**_
+
+![Summary](https://github.com/mapseed/espacios-verdes/blob/master/RemoteSensingWorkFlow.png)
+
 _Data Source: https://remotepixel.ca/projects/satellitesearch.html_
 
 ## **GETTING DATA**
